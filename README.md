@@ -36,13 +36,29 @@ cursor.
   <img width="857" height="439" alt="image" src="https://github.com/user-attachments/assets/ba423000-d9f8-4977-9d72-78f6316e1c65" />
 </p>
 
+## Camera: FLIR C5
 
+The project is built around the [FLIR C5](https://www.flir.com/products/c5/),
+a pocket-sized thermal camera. Every JPG it saves is radiometric: next to the
+picture it stores the temperature of each pixel of its 160 × 120 thermal
+sensor, plus a photo from its second, ordinary lens. The pipeline reads both
+straight from the file.
+
+Images reach this project through FLIR Ignite Sync, which copies them from the
+camera into a folder that `backend/watch.py` watches. You can also upload them
+by hand in the web app. The code was developed and tested with C5 images. Other
+FLIR cameras that save radiometric JPGs may work, but they haven't been tried.
+
+<p align="center">
+  <img src="docs/flir-c5.svg" width="520" alt="Illustration of the FLIR C5 thermal camera, front with a thermal image on screen and back with its two lenses" />
+</p>
 
 ## Repository layout
 
 ```
 backend/    Python: the pipeline, command-line tools, the web API, model training data prep
 frontend/   Next.js web app that talks to the backend API
+docs/       images used in this README
 ```
 
 Each folder has its own README with full details:
