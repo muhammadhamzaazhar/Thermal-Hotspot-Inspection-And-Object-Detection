@@ -1,5 +1,21 @@
 # Thermal Hotspot Inspection
 
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.15-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Ultralytics](https://img.shields.io/badge/Ultralytics_YOLOv8-8.4-111F68?logo=ultralytics&logoColor=white)](https://docs.ultralytics.com/)
+[![Transformers](https://img.shields.io/badge/Transformers-5.21-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/docs/transformers)
+[![OpenCV](https://img.shields.io/badge/OpenCV-5.1-5C3EE8?logo=opencv&logoColor=white)](https://opencv.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-2.5-013243?logo=numpy&logoColor=white)](https://numpy.org/)
+[![SciPy](https://img.shields.io/badge/SciPy-1.18-8CAAE6?logo=scipy&logoColor=white)](https://scipy.org/)
+[![flyr](https://img.shields.io/badge/flyr-5.1-555555)](https://pypi.org/project/flyr/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.167-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+
+[![Next.js](https://img.shields.io/badge/Next.js-16.5-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19.3-149ECA?logo=react&logoColor=white)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.3-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Run on Kaggle](https://img.shields.io/badge/Run_on-Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/muhammadhamzaazhar/substation-equipment-detection-with-yolo)
+
 Finds overheating electrical equipment in images from a FLIR thermal camera.
 
 A FLIR radiometric JPG carries two things: a temperature reading for every
