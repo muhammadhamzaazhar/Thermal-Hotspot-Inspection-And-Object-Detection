@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Model weights (large; download or copy separately)
+models/grounding_dino/
+models/yolo_world/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Dataset (649 MB; rebuilt with prepare_dataset.py)
+dataset/
+substation-semantic-dataset/
+
+# Generated results
+output/
+runs/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

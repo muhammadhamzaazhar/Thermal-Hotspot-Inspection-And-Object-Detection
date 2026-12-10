@@ -1,0 +1,47 @@
+{
+  "model": "yolov8m.pt",
+  "imgsz": 1280,
+  "epochs_trained": 79,
+  "best_epoch": 54,
+  "best_conf": 0.419,
+  "metrics": {
+    "train": {
+      "Precision": 0.882,
+      "Recall": 0.843,
+      "F1": 0.862,
+      "mAP50": 0.899,
+      "mAP50-95": 0.7
+    },
+    "val": {
+      "Precision": 0.783,
+      "Recall": 0.748,
+      "F1": 0.763,
+      "mAP50": 0.777,
+      "mAP50-95": 0.53
+    },
+    "test": {
+      "Precision": 0.786,
+      "Recall": 0.671,
+      "F1": 0.718,
+      "mAP50": 0.719,
+      "mAP50-95": 0.47
+    }
+  },
+  "classes": {
+    "0": "Open blade disconnect switch",
+    "1": "Closed blade disconnect switch",
+    "2": "Open tandem disconnect switch",
+    "3": "Closed tandem disconnect switch",
+    "4": "Breaker",
+    "5": "Fuse disconnect switch",
+    "6": "Glass disc insulator",
+    "7": "Porcelain pin insulator",
+    "8": "Muffle",
+    "9": "Lightning arrester",
+    "10": "Recloser",
+    "11": "Power transformer",
+    "12": "Current transformer",
+    "13": "Potential transformer",
+    "14": "Tripolar disconnect switch"
+  }
+}
