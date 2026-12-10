@@ -50,7 +50,7 @@ by hand in the web app. The code was developed and tested with C5 images. Other
 FLIR cameras that save radiometric JPGs may work, but they haven't been tried.
 
 <p align="center">
-  <img src="docs/flir-c5.svg" width="520" alt="Illustration of the FLIR C5 thermal camera, front with a thermal image on screen and back with its two lenses" />
+  <img width="476" height="278" alt="image" src="https://github.com/user-attachments/assets/efbeb041-3f7f-4a2d-b019-d40178f5a1ea" />
 </p>
 
 ## Repository layout
