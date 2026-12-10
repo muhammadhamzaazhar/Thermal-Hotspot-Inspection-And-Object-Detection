@@ -32,6 +32,12 @@ You can use it from the command line or through a web app: upload an image and
 see the hotspots and equipment on the photo, with the temperature under your
 cursor.
 
+<p align="center">
+  <img width="857" height="439" alt="image" src="https://github.com/user-attachments/assets/ba423000-d9f8-4977-9d72-78f6316e1c65" />
+</p>
+
+
+
 ## Repository layout
 
 ```
