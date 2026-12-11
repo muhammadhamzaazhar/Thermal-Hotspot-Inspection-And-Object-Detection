@@ -33,7 +33,7 @@ see the hotspots and equipment on the photo, with the temperature under your
 cursor.
 
 <p align="center">
-  <img width="857" height="439" alt="image" src="https://github.com/user-attachments/assets/ba423000-d9f8-4977-9d72-78f6316e1c65" />
+  <img width="1330" height="681" alt="image" src="https://github.com/user-attachments/assets/45da1b6c-f127-4f75-8722-db114a9e15f3" />
 </p>
 
 ## Camera: FLIR C5
